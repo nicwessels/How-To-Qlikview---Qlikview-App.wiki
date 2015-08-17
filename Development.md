@@ -14,8 +14,8 @@ SET MonthNames='Jan;Feb;Mar;Apr;May;Jun;Jul;Aug;Sep;Oct;Nov;Dec';
 SET DayNames='Mon;Tue;Wed;Thu;Fri;Sat;Sun';
 
 
-LOAD Continent, 
-     Country, 
+LOAD Continent,
+     Country,
      City
 FROM
 [C:\Users\nicholaw\Desktop\Thesis Work\App\Geo.csv]
